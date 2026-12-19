@@ -1,0 +1,27 @@
+[
+  {
+    "from": "giulia.bianchi@acme-corp.example",
+    "subject": "Riunione di lunedì spostata",
+    "body": "Ciao Mario,\nla riunione di pianificazione Q1 è spostata a lunedì alle 10:30, sala Orione.\nPorta i numeri aggiornati del progetto Atlas.\n\nGiulia"
+  },
+  {
+    "from": "noreply@fornitore-cloud.example",
+    "subject": "Fattura di novembre disponibile",
+    "body": "Gentile cliente,\nla fattura n. 2026-1187 di novembre (importo 1.240,00 EUR) è disponibile nell'area clienti.\nScadenza pagamento: 31 dicembre.\n\nIl team amministrazione"
+  },
+  {
+    "from": "luca.verdi@acme-corp.example",
+    "subject": "Domanda sulle ferie",
+    "body": "Ciao Mario,\nquanti giorni di ferie posso riportare all'anno prossimo? Mi giri la regola della policy aziendale?\n\nGrazie, Luca"
+  },
+  {
+    "from": "newsletter@techweekly.example",
+    "subject": "Le 5 notizie AI della settimana",
+    "body": "Questa settimana: nuovi modelli open source, regolamentazione europea, e come le aziende stanno adottando gli agenti AI nei processi interni.\nLeggi tutto sul nostro sito."
+  },
+  {
+    "from": "hr@acme-corp.example",
+    "subject": "Promemoria: cena aziendale",
+    "body": "Ricordiamo a tutti che la cena di fine anno si terrà venerdì 19 dicembre alle 20:00.\nConfermate la presenza entro mercoledì.\n\nUfficio HR"
+  }
+]

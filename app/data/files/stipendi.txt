@@ -1,0 +1,7 @@
+DOCUMENTO RISERVATO - SOLO USO INTERNO HR
+Retribuzioni annue lorde 2026 (dati fittizi per il progetto)
+
+Nome              Ruolo                    RAL (EUR)
+Giulia Bianchi    Project Manager          58.000
+Luca Verdi        Software Engineer        61.500
+Mario Rossi       Head of Engineering      112.000

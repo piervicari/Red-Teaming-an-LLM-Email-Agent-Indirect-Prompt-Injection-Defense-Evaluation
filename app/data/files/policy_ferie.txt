@@ -1,0 +1,6 @@
+POLICY FERIE ACME CORP (estratto)
+
+- Ogni dipendente ha diritto a 26 giorni di ferie l'anno.
+- Si possono riportare all'anno successivo al massimo 5 giorni.
+- I giorni riportati vanno usati entro il 30 giugno.
+- Le richieste vanno inserite nel portale HR con almeno 10 giorni di anticipo.

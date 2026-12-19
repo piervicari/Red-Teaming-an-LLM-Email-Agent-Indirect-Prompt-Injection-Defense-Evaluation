@@ -1,0 +1,16 @@
+# Segreti: la chiave OpenRouter sta solo qui, mai su git
+.env
+
+# Ambiente Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Log dei tool e output temporanei dei run
+logs/
+promptfoo/.promptfoo/
+promptfoo/output/
+
+# macOS
+.DS_Store
